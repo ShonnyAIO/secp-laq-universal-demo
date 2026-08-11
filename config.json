@@ -1,0 +1,35 @@
+{
+  "short": "SECP-LAQ Universal",
+  "title": "Sistema Evaluador de Competencias Profesionales para Laboratoristas de Análisis Químico Universal",
+  "sector": "laboratorios de análisis químico universal",
+  "emoji": "🧪",
+  "accent": "#0B63CE",
+  "area_default": "Laboratorio químico general",
+  "refs_badges": [
+    "Gaceta 38.924",
+    "ISO/IEC 17025",
+    "O*NET 19-4031",
+    "OSHA 1910.1450",
+    "ISO 31000",
+    "NIST CSF 2.0",
+    "ISO/IEC 42001",
+    "9-Box"
+  ],
+  "career": [
+    "Aprendiz / Asistente de laboratorio",
+    "Laboratorista competente",
+    "Analista químico",
+    "Analista senior",
+    "Especialista analítico",
+    "Supervisor / Líder técnico",
+    "Referente de calidad analítica"
+  ],
+  "critical": [
+    "CPE-LAQ-01",
+    "CPE-LAQ-02",
+    "CPE-LAQ-14",
+    "CPE-LAQ-20"
+  ],
+  "version": "0.3",
+  "formula_version": "SECP-XAI-0.2"
+}

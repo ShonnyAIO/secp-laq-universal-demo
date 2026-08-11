@@ -1,0 +1,902 @@
+{
+  "CG-01": [
+    {
+      "grado": 0,
+      "indicador": "No se involucra.",
+      "conductas_asociadas": "No muestra interés por transmitir o brindar apoyo ante el desarrollo de actividades solidarias"
+    },
+    {
+      "grado": 1,
+      "indicador": "Brinda apoyo y feedback adecuado",
+      "conductas_asociadas": "Participa en actividades sociales. Aporta iniciativas para ofrecer mejores propuestas a los ciudadanos."
+    },
+    {
+      "grado": 2,
+      "indicador": "Manifiesta una actitud proactiva y positiva ante actividades socales, dirigidas a la colectividad.",
+      "conductas_asociadas": "Expresa una actitud positiva ante iniciativas solidarias. Aporta ideas para el desarrollo de mejoras a la colectividad."
+    },
+    {
+      "grado": 3,
+      "indicador": "Promociona y alienta una actitud abierta y continua en el desarrollo de iniciativas solidarias.",
+      "conductas_asociadas": "Alienta a sus compañeros a tomar responsabilidades en este tipo de actividades. Siempre colabora para superar los obstáculos."
+    },
+    {
+      "grado": 4,
+      "indicador": "Orienta, conduce y gerencia actividades dirigidas a combatir la exclusión social.",
+      "conductas_asociadas": "Se responsabiliza por el desarrollo de acciones solidarias, enfrenta los problemas que se presentan para dar curso a esas iniciativas. Reconoce la necesidad de ser un modelo a seguir."
+    }
+  ],
+  "CG-02": [
+    {
+      "grado": 0,
+      "indicador": "No se involucra",
+      "conductas_asociadas": "No muestra interés por el entorno. No se comunica"
+    },
+    {
+      "grado": 1,
+      "indicador": "Se interesa por los factores o situaciones de su entorno.",
+      "conductas_asociadas": "Evalúa la situación. Eventualmente propone acciones."
+    },
+    {
+      "grado": 2,
+      "indicador": "Evalúa y observa la situación objetivamente, para aportar soluciones.",
+      "conductas_asociadas": "Propone acciones, conductas o proyectos que favorezcan el bien colectivo."
+    },
+    {
+      "grado": 3,
+      "indicador": "Se involucra constantemente con su entorno.",
+      "conductas_asociadas": "Sistemáticamente evalúa las consecuencias de las acciones tomadas. Aporta sus capacidades y experiencias en pro del bienestar social."
+    },
+    {
+      "grado": 4,
+      "indicador": "Siempre brinda sus competencias y capacidades en el desarrollo de proyectos necesarios en el contexto social.",
+      "conductas_asociadas": "Se compromete en el desarrollo de acciones que respondan favorablemente al colectivo. Evalúa constantemente su entorno, atento a aportar sus mejores acciones dirigidas a disminuir la exclusión social."
+    }
+  ],
+  "CG-03": [
+    {
+      "grado": -1,
+      "indicador": "Centrado en mostrar sus propias habilidades.",
+      "conductas_asociadas": "No da solución a las necesidades del ciudadano"
+    },
+    {
+      "grado": 0,
+      "indicador": "Presta servicio mínimo.",
+      "conductas_asociadas": "Responde inmediatamente pero sin intentar comprender las necesidades o problemas del ciudadano."
+    },
+    {
+      "grado": 1,
+      "indicador": "Control y seguimiento.",
+      "conductas_asociadas": "Gestiona y da respuesta ágil y eficiente a las necesidades de los ciudadanos, en relación con las posibilidades de la organización. Da seguimiento adecuadamente las quejas y sugerencias de los ciudadanos."
+    },
+    {
+      "grado": 2,
+      "indicador": "Mantiene clara comunicación con el ciudadano.",
+      "conductas_asociadas": "Manifiesta interés por atender las necesidades de los ciudadanos y dar solución a sus problemas."
+    },
+    {
+      "grado": 3,
+      "indicador": "Toma responsabilidad en persona.",
+      "conductas_asociadas": "Coordina eficientemente con otras unidades procedimientos para satisfacer al ciudadano."
+    },
+    {
+      "grado": 4,
+      "indicador": "Actúa como un consejero de confianza.",
+      "conductas_asociadas": "Posee un trato cordial y amable."
+    }
+  ],
+  "CG-04": [
+    {
+      "grado": -1,
+      "indicador": "No se esfuerza.",
+      "conductas_asociadas": "No muestra compromiso con el trabajo."
+    },
+    {
+      "grado": 0,
+      "indicador": "Cumplimiento mínimo.",
+      "conductas_asociadas": "Solo hace lo que se le pide."
+    },
+    {
+      "grado": 1,
+      "indicador": "Hace bien su trabajo.",
+      "conductas_asociadas": "Asume las responsabilidades propias del cargo o puesto de trabajo."
+    },
+    {
+      "grado": 2,
+      "indicador": "Establece sus propios estándares de excelencia.",
+      "conductas_asociadas": "Optimiza tiempos y medios para obtener la calidad del servicio y la eficiencia en la propia tarea."
+    },
+    {
+      "grado": 3,
+      "indicador": "Mejora el rendimiento.",
+      "conductas_asociadas": "Muestra un alto grado de responsabilidad por las consecuencias de los resultados obtenidos."
+    },
+    {
+      "grado": 4,
+      "indicador": "Establece metas desafiantes.",
+      "conductas_asociadas": "Establece y actúa para alcanzar metas difíciles pero imposibles."
+    },
+    {
+      "grado": 5,
+      "indicador": "Es persistente con relación a los esfuerzos para alcanzar las metas.",
+      "conductas_asociadas": "Aporta valor por encima de lo esperado, con participación importante de los objetivos organizacionales."
+    }
+  ],
+  "CG-05": [
+    {
+      "grado": -1,
+      "indicador": "No es honesto.",
+      "conductas_asociadas": "Su conducta es inconsistente con los valores que expresa."
+    },
+    {
+      "grado": 0,
+      "indicador": "Es neutro.",
+      "conductas_asociadas": "Su compromiso no manifiesta valores personales ni organizacionales."
+    },
+    {
+      "grado": 1,
+      "indicador": "Es neutro en cuanto a su discrepancia de valores.",
+      "conductas_asociadas": "Reconoce sus propias discrepancias entre el valor expresado y su conducta. Demuestra honestidad al reportar una situación."
+    },
+    {
+      "grado": 2,
+      "indicador": "Su conducta es consistente con sus valores.",
+      "conductas_asociadas": "Su propia conducta es consistente con los valores expresados. Es honesto ante sus colaboradores. Es justo y respetuoso en su trato con los demás."
+    },
+    {
+      "grado": 3,
+      "indicador": "Es honesto ante los demás.",
+      "conductas_asociadas": "Da consejos genuinos. Habla de sus opiniones pero muestra respeto y escucha a otros con quienes puede no estar de acuerdo. Actúa profesionalmente ante sus compañeros de equipo de trabajo, ciudadanos y colegas. Mantiene la confidencialidad cuando es necesario."
+    },
+    {
+      "grado": 4,
+      "indicador": "Demuestra altos estándares de profesionalismo.",
+      "conductas_asociadas": "Actúa bajo los principios de igualdad y respeto."
+    },
+    {
+      "grado": 5,
+      "indicador": "Demanda honestidad en los demás.",
+      "conductas_asociadas": "Actúa de acuerdo con la ética de la responsabilidad, tomando conciencia de las repercusiones de su actuación y exige comportamiento igual de los demás. Articula los valores personales y los valores de la organización y acciones."
+    }
+  ],
+  "CG-06": [
+    {
+      "grado": -1,
+      "indicador": "Evita el trabajo que se requiere.",
+      "conductas_asociadas": "Trata de librarse del trabajo."
+    },
+    {
+      "grado": 0,
+      "indicador": "No realiza su trabajo.",
+      "conductas_asociadas": "Requiere supervisión constante."
+    },
+    {
+      "grado": 1,
+      "indicador": "Trabaja independientemente.",
+      "conductas_asociadas": "Propone mejoras a los procedimientos definidos, que redundan en una mejora de los servicios. Completa sus tareas sin supervisión constante."
+    },
+    {
+      "grado": 2,
+      "indicador": "Aborda las oportunidades y problemas.",
+      "conductas_asociadas": "Busca efectivamente respuesta a las necesidades de los ciudadanos. Manifiesta una disposición proactiva a la resolución de problemas."
+    },
+    {
+      "grado": 3,
+      "indicador": "Es decidido frente a la crisis.",
+      "conductas_asociadas": "Actúa antes que se lo pidan o antes de ser forzado por las circunstancias."
+    },
+    {
+      "grado": 4,
+      "indicador": "Se adapta a los cambios.",
+      "conductas_asociadas": "Demuestra agilidad en la respuesta a los cambios."
+    }
+  ],
+  "CG-07": [
+    {
+      "grado": -1,
+      "indicador": "Sigue rígidamente los procedimientos.",
+      "conductas_asociadas": "A pesar de problemas obvios, no reconoce otros puntos de vista como validos. Conserva siempre el mismo punto de vista."
+    },
+    {
+      "grado": 0,
+      "indicador": "Siempre sigue los procedimientos.",
+      "conductas_asociadas": "Necesita pautas y normas establecidas."
+    },
+    {
+      "grado": 1,
+      "indicador": "Es objetivo.",
+      "conductas_asociadas": "Reconoce la validez de diferentes puntos de vista. Aborda y gestiona las situaciones imprevistas, profundizando, comprendiendo, canalizando o transformando la situación."
+    },
+    {
+      "grado": 2,
+      "indicador": "Tiene flexibilidad para adaptarse a los cambios.",
+      "conductas_asociadas": "Se adapta fácilmente a nuevas situaciones o cambios en el entorno. Adapta acciones para contribuir al logro de los objetivos y metas de la organización."
+    },
+    {
+      "grado": 3,
+      "indicador": "Adapta su táctica (enfoque)",
+      "conductas_asociadas": "Integra y articula rápidamente datos e información. Adapta su enfoque a cada situación. Cambia su comportamiento para ajustarse a la situación."
+    },
+    {
+      "grado": 4,
+      "indicador": "Realiza cambios en la organización.",
+      "conductas_asociadas": "Implementa en forma rápida las propuestas que plantea la organización ante situaciones complejas."
+    },
+    {
+      "grado": 5,
+      "indicador": "Adopta estrategias.",
+      "conductas_asociadas": "Revisa los métodos de trabajo y los modifica para adaptarse a los cambios."
+    }
+  ],
+  "CG-08": [
+    {
+      "grado": -1,
+      "indicador": "Desanima.",
+      "conductas_asociadas": "Genera expectativas negativas en los demás."
+    },
+    {
+      "grado": 0,
+      "indicador": "No hace esfuerzo para el desarrollo de la persona.",
+      "conductas_asociadas": "Se focaliza en hacer bien su propio trabajo para dar el ejemplo más que en las necesidades de los demás."
+    },
+    {
+      "grado": 1,
+      "indicador": "Expresa expectativas positivas del personal.",
+      "conductas_asociadas": "Cree que los demás pueden aprender por sus propios medios. Realiza comentarios positivos en cuanto al potencial de los demás."
+    },
+    {
+      "grado": 2,
+      "indicador": "Da indicaciones oportunas.",
+      "conductas_asociadas": "Explica como hacer las tareas, da sugerencias útiles."
+    },
+    {
+      "grado": 3,
+      "indicador": "Brinda asistencia.",
+      "conductas_asociadas": "Da explicaciones y ofrece ayuda. Da soporte práctico o asistencia para hacer un trabajo más fácil (recursos adicionales o información)."
+    },
+    {
+      "grado": 4,
+      "indicador": "Promueve la capacitación.",
+      "conductas_asociadas": "Hace una asignación adecuada de las tareas, el entrenamiento formal u otras experiencias con el propósito de promover el desarrollo y aprendizaje del personal."
+    },
+    {
+      "grado": 5,
+      "indicador": "Promueve el desarrollo.",
+      "conductas_asociadas": "Identifica necesidades de entrenamiento o desarrollo y establece acciones para satisfacerlos. Da autonomía para la realización de las tareas, con la formalidad de estimar el desarrollo."
+    }
+  ],
+  "CG-09": [
+    {
+      "grado": -1,
+      "indicador": "No coopera.",
+      "conductas_asociadas": "Causa problemas al grupo."
+    },
+    {
+      "grado": 0,
+      "indicador": "Neutral o no se aplica.",
+      "conductas_asociadas": "No participa o no es miembro de ningún grupo."
+    },
+    {
+      "grado": 1,
+      "indicador": "Coopera.",
+      "conductas_asociadas": "Participa con gusto, apoya las decisiones del grupo. Realiza su cuota de trabajo."
+    },
+    {
+      "grado": 2,
+      "indicador": "Comparte información.",
+      "conductas_asociadas": "Comparte toda la información util y relevante para el grupo."
+    },
+    {
+      "grado": 3,
+      "indicador": "Expresa expectativas positivas.",
+      "conductas_asociadas": "Expresa expectativas positivas de los otros integrantes del equipo de trabajo. Habla en forma positiva de los miembros del grupo. Respeta la diversidad de opiniones."
+    },
+    {
+      "grado": 4,
+      "indicador": "Reconoce y demuestra confianza.",
+      "conductas_asociadas": "Reconoce y confía en las habilidades y capacidades del grupo para el logro de los objetivos."
+    },
+    {
+      "grado": 5,
+      "indicador": "Resuelve conflictos.",
+      "conductas_asociadas": "Alienta o facilita una beneficiosa resolución de conflictos."
+    }
+  ],
+  "CG-10": [
+    {
+      "grado": -1,
+      "indicador": "No cumple los objetivos ni las metas establecidas",
+      "conductas_asociadas": "No logra el cumplimiento de las tareas."
+    },
+    {
+      "grado": 0,
+      "indicador": "Obtiene logros parciales.",
+      "conductas_asociadas": "Logra los objetivos pero fuera del tiempo. No establece prioridades adecuadamente."
+    },
+    {
+      "grado": 1,
+      "indicador": "Cumple con su propio trabajo y atiende necesidades del equipo de trabajo.",
+      "conductas_asociadas": "Se focaliza en la tarea que esta haciendo más allá de las interrupciones y atiende las necesidades del equipo de trabajo cuando es requerido y su tiempo lo permite."
+    },
+    {
+      "grado": 2,
+      "indicador": "Coordina su propio trabajo con el de los demás para maximizar la eficacia.",
+      "conductas_asociadas": "Sistemáticamente recaba y analiza información relevante para planificar un curso de acción. Planea con sentido apropiado lo importante y el tiempo demandado para realizarlo. Se anticipa a los obstáculos de manera real cuando planifica."
+    },
+    {
+      "grado": 3,
+      "indicador": "Planifica su propio trabajo y el del equipo.",
+      "conductas_asociadas": "Desarrollo de sistemas para organizar el fluido de trabajo de un equipo asegurando la calidad, precisión y tiempo apropiado de respuesta. Establece objetivos y desarrolla metas que pueden ser medidas correctamente. Planifica la asignación de tareas y la distribución de los recursos adecuadamente."
+    },
+    {
+      "grado": 4,
+      "indicador": "Desarrolla estrategias de corto y mediano plazo para su organización.",
+      "conductas_asociadas": "Desarrolla y maneja estrategias críticas para el éxito de la organización a corto y mediano plazo. Identifica los factores de éxito y determina las instancias para el logro de los mismos."
+    },
+    {
+      "grado": 5,
+      "indicador": "Desarrolla estrategias a largo plazo.",
+      "conductas_asociadas": "Toma decisiones adecuadas sobre como posicionar a la organización para que esta tome ventaja de las oportunidades en el futuro."
+    }
+  ],
+  "CG-11": [
+    {
+      "grado": -1,
+      "indicador": "No se esfuerza.",
+      "conductas_asociadas": "No hace ningún esfuerzo para alcanzar las normas de la organización."
+    },
+    {
+      "grado": 0,
+      "indicador": "Esfuerzo mínimo.",
+      "conductas_asociadas": "Hace el mínimo esfuerzo para promover el logro de metas y objetivos organizacionales."
+    },
+    {
+      "grado": 1,
+      "indicador": "Esfuerzo activo.",
+      "conductas_asociadas": "Se identifica con los objetivos de la organización haciéndolos propios e instrumentando acciones comprometidas con el logro de los objetivos comunes. Se siente orgulloso de ser parte de la organización y actuar consecuentemente."
+    },
+    {
+      "grado": 2,
+      "indicador": "Sentido de propósito.",
+      "conductas_asociadas": "Alcanza los objetivos pautados, esforzándose para mejorar continuamente, participar y aportar ideas. Comprende y sostiene activamente la misión y metas de la organización."
+    },
+    {
+      "grado": 3,
+      "indicador": "Responsabilidad.",
+      "conductas_asociadas": "Se responsabiliza por los resultados de sus tareas."
+    },
+    {
+      "grado": 4,
+      "indicador": "Prioriza las metas de la organización.",
+      "conductas_asociadas": "Antepone las necesidades de la organización a sus propias necesidades."
+    }
+  ],
+  "CG-12": [
+    {
+      "grado": 0,
+      "indicador": "No requiere. Evita contactos.",
+      "conductas_asociadas": "Esta competencia no es necesaria para el puesto. Evita las interacciones sociales."
+    },
+    {
+      "grado": 1,
+      "indicador": "Utiliza sus contactos para conseguir objetivos.",
+      "conductas_asociadas": "Establece relaciones a nivel laboral. Se esfuerza para dar una imagen adecuada."
+    },
+    {
+      "grado": 2,
+      "indicador": "Construye redes organizacionales a fin de favorecerla.",
+      "conductas_asociadas": "Se relaciona con naturalidad con gran variedad de personas Indica y mantiene relaciones sociales con los compañeros de trabajo y los ciudadanos. Se esfuerza por mantener estas relaciones."
+    },
+    {
+      "grado": 3,
+      "indicador": "Se gana la confianza de las personas construyendo relaciones de largo plazo.",
+      "conductas_asociadas": "Hace que los demás se sientan cómodos con su presencia. Utiliza sus amistades personales para ampliar sus contactos laborales. Entabla relaciones de mutuo respeto y confianza como base de futuras negociaciones."
+    },
+    {
+      "grado": 4,
+      "indicador": "Establece una amplia red de contactos.",
+      "conductas_asociadas": "Construye relaciones tanto dentro como fuera de la organización que le proveen información y contactos útiles para el logro de los objetivos de la organización. Establece un ambiente cordial con personas desconocidas desde el primer momento."
+    },
+    {
+      "grado": 5,
+      "indicador": "Representa oficialmente a la organización.",
+      "conductas_asociadas": "Organiza eventos sociales con el propósito específico de reafirmar lazos y relaciones. Utiliza sus contactos sociales y políticos para alcanzar objetivos organizacionales. Identifica y crea nuevas oportunidades en beneficio de la organización."
+    }
+  ],
+  "CG-13": [
+    {
+      "grado": -1,
+      "indicador": "Abdica.",
+      "conductas_asociadas": "Se rehúsa o falla al conducir, no da pautas o directivas cuando los integrantes del equipo de trabajo la necesitan."
+    },
+    {
+      "grado": 0,
+      "indicador": "No aplica.",
+      "conductas_asociadas": "El trabajo no requiere liderazgo."
+    },
+    {
+      "grado": 1,
+      "indicador": "Maneja reuniones.",
+      "conductas_asociadas": "Gerencia las reuniones, formula agenda y objetivos, controla el tiempo, realiza asignaciones."
+    },
+    {
+      "grado": 2,
+      "indicador": "Informa al personal.",
+      "conductas_asociadas": "Deja que el personal afectado por una decisión sepa que esta ocurriendo. Asegura que el grupo tenga toda la información necesaria. Puede explicar las razones de una decisión."
+    },
+    {
+      "grado": 3,
+      "indicador": "Usa la autoridad como justicia.",
+      "conductas_asociadas": "Usa la autoridad y poder en forma justa y equitativa. Hace un esfuerzo personal por tratar a todos los miembros del grupo justamente."
+    },
+    {
+      "grado": 4,
+      "indicador": "Promueve la efectividad del equipo de trabajo.",
+      "conductas_asociadas": "Usa estrategias para promover la moral del equipo y su productividad."
+    },
+    {
+      "grado": 5,
+      "indicador": "Se posiciona así mismo como líder.",
+      "conductas_asociadas": "Asegura que el personal acuerde con la misión del líder, objetivos, agenda, clima organizacional y sus políticas. “se coloca como un buen ejemplo” (Ej. Muestra conductas deseadas). Asegura que se completen las tareas del grupo."
+    },
+    {
+      "grado": 6,
+      "indicador": "Comunica una misión requerida.",
+      "conductas_asociadas": "Tiene carisma genuino, comunica la misión de la organización, generando entusiasmo y compromiso."
+    }
+  ],
+  "CG-14": [
+    {
+      "grado": -1,
+      "indicador": "Se resiste a aprender.",
+      "conductas_asociadas": "Evita incorporar nuevos conocimientos. Se resiste a nuevas ideas y técnicas."
+    },
+    {
+      "grado": 0,
+      "indicador": "Neutral.",
+      "conductas_asociadas": "No se preocupa por incorporar nuevos conocimientos pero tampoco se resiste activamente."
+    },
+    {
+      "grado": 1,
+      "indicador": "Se interesa por aprender.",
+      "conductas_asociadas": "Se preocupa por adquirir conocimientos y habilidades."
+    },
+    {
+      "grado": 2,
+      "indicador": "Aplica conocimientos adquiridos.",
+      "conductas_asociadas": "Manifiesta una curiosidad activa por la adquisición de nuevos conocimientos. Aplica conocimientos adquiridos a sus tareas habituales."
+    },
+    {
+      "grado": 3,
+      "indicador": "Transfiere los conocimientos a su entorno.",
+      "conductas_asociadas": "Aplica los conocimientos adquiridos a los desafíos que enfrenta. Transfiere sus conocimientos."
+    },
+    {
+      "grado": 4,
+      "indicador": "Promueve el aprendizaje continuo.",
+      "conductas_asociadas": "Estimula al entorno para la adquisición de nuevos conocimientos. Mantiene una red de contactos técnicos y profesionales con el objeto de esta, acorde a los nuevos cambios tecnológicos."
+    }
+  ],
+  "CG-15": [
+    {
+      "grado": 0,
+      "indicador": "No aplica.",
+      "conductas_asociadas": "Responde automáticamente a las necesidades y requerimientos, sin ningún tipo de análisis."
+    },
+    {
+      "grado": 1,
+      "indicador": "Analiza los problemas.",
+      "conductas_asociadas": "Analiza los problemas por tareas o actividades."
+    },
+    {
+      "grado": 2,
+      "indicador": "Ve relaciones básicas.",
+      "conductas_asociadas": "Analiza las relaciones entre las partes de un problema o situación. Realiza relaciones causales simples (A causa de “B”, sucede “C”) o pros y contra de las decisiones. Pone prioridades a las tareas, actividades o procesos importantes."
+    },
+    {
+      "grado": 3,
+      "indicador": "Ve relaciones múltiples.",
+      "conductas_asociadas": "Analiza las relaciones entre las diversas partes de un problema o situación. Reconoce diversas causas probables de eventos o diferentes consecuencias de las acciones. Anticipa los obstáculos que pueden surgir en un proceso y los pasos a seguir para su solución."
+    },
+    {
+      "grado": 4,
+      "indicador": "Realiza planes y análisis complejos.",
+      "conductas_asociadas": "Utiliza diferentes técnicas para analizar las partes de un problema complejo para lograr una solución. Presenta soluciones causales en cadena."
+    }
+  ],
+  "CG-16": [
+    {
+      "grado": -1,
+      "indicador": "Falta de comprensión de la estructura organizacional.",
+      "conductas_asociadas": "Comete errores."
+    },
+    {
+      "grado": 0,
+      "indicador": "No político.",
+      "conductas_asociadas": "Responde a los requerimientos explícitos, se focaliza en su propio trabajo e ignora o desdeña los aspectos políticos de la organización."
+    },
+    {
+      "grado": 1,
+      "indicador": "Comprende la estructura formal.",
+      "conductas_asociadas": "Reconoce o describe, maneja la estructura formal o jerárquica de la organización: Niveles Directivos, Niveles de Apoyo, y Niveles Operativos. Reconoce reglas, controles y procedimientos de operación."
+    },
+    {
+      "grado": 2,
+      "indicador": "Comprende la estructura informal.",
+      "conductas_asociadas": "Comprende y puede usar las estructuras informales definidas por equipos de trabajo, reconociendo e identificando responsables y actores claves que influyen en la desiciones."
+    },
+    {
+      "grado": 3,
+      "indicador": "Comprende clima organizacional y cultura.",
+      "conductas_asociadas": "Reconoce los requerimientos organizacionales. Reconoce y usa la cultura organizacional y el lenguaje que mejor sea utilizado."
+    },
+    {
+      "grado": 4,
+      "indicador": "Comprende los temas fundamentales de la organización.",
+      "conductas_asociadas": "Comprende (y dirige) las razones de comportamiento organizacional o problemas fundamentales, oportunidad o fuerzas políticas que afectan la organización. Describe la estructura funcional subyacente fundamental de la organización."
+    },
+    {
+      "grado": 5,
+      "indicador": "Comprende los problemas fundamentales de largo plazo.",
+      "conductas_asociadas": "Comprende los problemas subyacentes de largo plazo, oportunidades o fuerzas políticas que afectan a la organización en relación con el mundo externo."
+    }
+  ],
+  "CG-17": [
+    {
+      "grado": 0,
+      "indicador": "Aplica y recomienda respuestas estándar.",
+      "conductas_asociadas": "Realiza su trabajo de acuerdo a parámetros ya establecidos."
+    },
+    {
+      "grado": 1,
+      "indicador": "Aplica y recomienda soluciones para resolver problemas.",
+      "conductas_asociadas": "Propone y realiza nuevas formas de trabajo para mejorar el rendimiento de la unidad."
+    },
+    {
+      "grado": 2,
+      "indicador": "Incorpora valor agregado.",
+      "conductas_asociadas": "Realiza cosas diferentes que aun no siendo novedosas, no han sido llevadas a cabo en la organización. Recomienda soluciones a problemas basándose en sus experiencias similares."
+    },
+    {
+      "grado": 3,
+      "indicador": "Presenta soluciones novedosas.",
+      "conductas_asociadas": "Mejora el rendimiento haciendo cosas únicas y novedosas para la organización, tomando en cuenta el entorno."
+    },
+    {
+      "grado": 4,
+      "indicador": "Presenta soluciones novedosas y originales.",
+      "conductas_asociadas": "Introduce cambios novedosos, originales y efectivos, incorporando nuevas maneras de hacer las cosas, logrando una transformación a nivel organizacional."
+    }
+  ],
+  "CG-18": [
+    {
+      "grado": 0,
+      "indicador": "Poco interés por aprender.",
+      "conductas_asociadas": "Posee poco conocimiento asociado a su especialidad y no demuestra interés por aprenderlo."
+    },
+    {
+      "grado": 1,
+      "indicador": "Se muestra interesado en adquirir los conocimientos necesarios para realizar sus funciones.",
+      "conductas_asociadas": "Posee el conocimiento requerido para el desempeño de sus funciones."
+    },
+    {
+      "grado": 2,
+      "indicador": "Se aplica sobre diferentes temas asociados al área de trabajo.",
+      "conductas_asociadas": "Conoce todos los temas asociados con su especialidad y muestra interés por seguir aprendiendo."
+    },
+    {
+      "grado": 3,
+      "indicador": "Esta en constante búsqueda del conocimiento, plenamente interesado en aprender.",
+      "conductas_asociadas": "Entiende y posee un alto conocimiento sobre todos los temas relacionados con su especialidad y sobre aspectos más complejos. Constantemente se interesa por aprender."
+    },
+    {
+      "grado": 4,
+      "indicador": "Promueve el aprendizaje continuo y estimula al entorno para adquirir nuevos conocimientos.",
+      "conductas_asociadas": "Entiende y posee un alto conocimiento sobre todos los temas relacionados con su especialidad y sobre aspectos más complejos. Constantemente se interesa por aprender. Además, comparte con los demás su conocimiento y experiencia. Es deferente con sus compañeros de trabajo y en el ámbito de aplicación donde actúa."
+    }
+  ],
+  "CG-19": [
+    {
+      "grado": 0,
+      "indicador": "No se involucra.",
+      "conductas_asociadas": "No se involucra. Siente la presión de la situación y se mantiene al margen de la discusión."
+    },
+    {
+      "grado": 1,
+      "indicador": "Evita situaciones fuertes.",
+      "conductas_asociadas": "Controla sus emociones. Siente el impulso de hacer algo inapropiado pero resiste la tentación. Puede que abandone el lugar o se aparte del desencadenante de las emociones para controlarlas."
+    },
+    {
+      "grado": 2,
+      "indicador": "Posee autocontrol.",
+      "conductas_asociadas": "Controla sus emociones frente a sentimientos fuertes. No cae en la situación de actuar irreflexivamente."
+    },
+    {
+      "grado": 3,
+      "indicador": "Aun cuando siente las emociones, no se deja llevas por estas.",
+      "conductas_asociadas": "Siente emociones fuertes tales como enfado y frustración extrema, pero continua hablando, actuando o trabajando con calma."
+    },
+    {
+      "grado": 4,
+      "indicador": "Se desenvuelve muy bien, posee un gran dominio de si mismo.",
+      "conductas_asociadas": "Maneja efectivamente sus emociones. Evita las manifestaciones de las emociones fuertes o el estrés sostenido; sigue funcionando bien o responde constructivamente a pesar del estrés."
+    }
+  ],
+  "CG-20": [
+    {
+      "grado": 0,
+      "indicador": "No se establecen metas a largo plazo.",
+      "conductas_asociadas": "Se dedica a cumplir con el desarrollo de su trabajo en el presente."
+    },
+    {
+      "grado": 1,
+      "indicador": "Realiza las metas establecidas.",
+      "conductas_asociadas": "Cumple con las metas establecidas, sin dar valor agregado."
+    },
+    {
+      "grado": 2,
+      "indicador": "Realiza las metas establecidas, generando aportes.",
+      "conductas_asociadas": "Da valor agregado a las metas planteadas."
+    },
+    {
+      "grado": 3,
+      "indicador": "Persevera en el cumplimiento de las metas.",
+      "conductas_asociadas": "Cumple con las metas establecidas y persevera en alcanzarlas a corto, mediano y largo plazo."
+    },
+    {
+      "grado": 4,
+      "indicador": "Desarrolla metas nuevas cada día.",
+      "conductas_asociadas": "Conocen claramente las tendencias del entorno y se adecuan a el."
+    }
+  ],
+  "CG-21": [
+    {
+      "grado": 0,
+      "indicador": "Se muestra neutro. No actúa para persuadir.",
+      "conductas_asociadas": "Demuestra acción de persuadir aunque no actúa."
+    },
+    {
+      "grado": 1,
+      "indicador": "Intenta producir un efecto o impacto.",
+      "conductas_asociadas": "Manifiesta la intención pero no ejecuta acciones específicas para persuadir a otros. Muestra preocupación por la reputación, el estatus, la apariencia."
+    },
+    {
+      "grado": 2,
+      "indicador": "Realiza acciones para persuadir a otros.",
+      "conductas_asociadas": "Utiliza una única acción para persuadir. Elabora anticipadamente varios argumentos o puntos de vista para lograr su objetivo."
+    },
+    {
+      "grado": 3,
+      "indicador": "Es capaz de influenciar a los demás en diferentes circunstancias, aun las más difíciles.",
+      "conductas_asociadas": "Calcula el impacto de sus palabras y acciones. Adapta sus argumentos para persuadir e influir en sus compañeros y lograr acuerdos e iniciativas espontáneas. Anticipa los posibles impactos por efectos de un cambio o acción sobre el individuo o grupo de ellos."
+    },
+    {
+      "grado": 4,
+      "indicador": "Tiene mucha capacidad para influenciar o persuadir a alguien, genera cadenas de influencia entre personas claves.",
+      "conductas_asociadas": "Utiliza estrategias y cadenas de influencias indirectas. Utiliza una estrategia formada por diferentes y sucesivas acciones para influenciar en los demás, adaptando cada acción a los diferentes interlocutores. Crea estructuras de trabajo o cambios en las rutinas organizacionales para obtener conductas positivas y fomentar logros."
+    }
+  ],
+  "CG-22": [
+    {
+      "grado": 0,
+      "indicador": "No es seguro.",
+      "conductas_asociadas": "No demuestra seguridad en sus acciones. Trabajo bajo supervisión continua."
+    },
+    {
+      "grado": 1,
+      "indicador": "Muestra confianza en si misma.",
+      "conductas_asociadas": "Trabaja sin requerir supervisión. Aparece seguro ante los demás."
+    },
+    {
+      "grado": 2,
+      "indicador": "Se muestra muy seguro y decidido en la mayoría de sus conductas.",
+      "conductas_asociadas": "Actúa sin necesidad de consultar. Muestra seguridad en sus acciones."
+    },
+    {
+      "grado": 3,
+      "indicador": "Muestra una conducta abierta y presenta su posición ante hechos, acciones y situaciones de manera clara y segura.",
+      "conductas_asociadas": "Busca nuevas responsabilidades. Presenta argumentos cuando no esta de acuerdo con sus superiores."
+    },
+    {
+      "grado": 4,
+      "indicador": "Se presenta como una persona con un alto grado de seguridad y demuestra su posición ante hechos con convicción y firmeza.",
+      "conductas_asociadas": "Disfruta con los cometidos desafiantes. Presenta sus argumentos de manera serena."
+    }
+  ],
+  "CG-23": [
+    {
+      "grado": 0,
+      "indicador": "Le cuesta trabajo comunicarse.",
+      "conductas_asociadas": "En ocasiones sus respuestas orales y escritas no son bien interpretadas."
+    },
+    {
+      "grado": 1,
+      "indicador": "Se comunica en términos normales.",
+      "conductas_asociadas": "Se comunica sin ruidos evidentes, buena formulación de sus argumentos."
+    },
+    {
+      "grado": 2,
+      "indicador": "Es buen interlocutor.",
+      "conductas_asociadas": "Es reconocido en su área de incumbencia por transmitir información de manera confiable. Maneja situaciones y reuniones."
+    },
+    {
+      "grado": 3,
+      "indicador": "Busca mecanismos para mejorar cada vez más la comunicación.",
+      "conductas_asociadas": "Utiliza herramientas y metodologías para diseñar y preparar la mejor estrategia comunicacional."
+    },
+    {
+      "grado": 4,
+      "indicador": "Su grado de comunicación es excelente.",
+      "conductas_asociadas": "Se le reconoce por su habilidad para identificar los momentos y la forma mas adecuada para exponer diferentes situaciones en las políticas de la organización."
+    }
+  ],
+  "CG-24": [
+    {
+      "grado": 0,
+      "indicador": "No tiene.",
+      "conductas_asociadas": "Capacidad de mediación."
+    },
+    {
+      "grado": 1,
+      "indicador": "La mediación es planteada por otros.",
+      "conductas_asociadas": "Atiende los objetivos de la organización, pero no logra acuerdos satisfactorios."
+    },
+    {
+      "grado": 2,
+      "indicador": "No considera el interés del colectivo.",
+      "conductas_asociadas": "Realiza acuerdos satisfactorios para la organización pero no siempre el interés colectivo."
+    },
+    {
+      "grado": 3,
+      "indicador": "Plantea mediaciones satisfactorias.",
+      "conductas_asociadas": "Llega a acuerdos satisfactorios en el mayor número de las negociaciones a su cargo en concordancia con los objetivos de la organización."
+    },
+    {
+      "grado": 4,
+      "indicador": "Presenta una buena estrategia de mediación.",
+      "conductas_asociadas": "Es reconocido por su habilidad para llegar a acuerdos satisfactorios para todos y llamado por otros para colaborar en estas situaciones. Utiliza herramientas y metodologías para diseñar y preparar la estrategia de la mediación."
+    }
+  ],
+  "CG-25": [
+    {
+      "grado": 1,
+      "indicador": "No establece vínculos fácilmente con entes externos.",
+      "conductas_asociadas": "Le resulta difícil conseguir apoyo y cooperación de redes complejas. Se maneja adecuadamente cuando se mueve dentro de los vínculos conocidos."
+    },
+    {
+      "grado": 2,
+      "indicador": "Obtiene la cooperación de personas necesarias.",
+      "conductas_asociadas": "En ocasiones logra establecer relaciones convenientes para la organización, obteniendo la cooperación de personas necesarias."
+    },
+    {
+      "grado": 3,
+      "indicador": "Establece fuertes vínculos con personas necesarias.",
+      "conductas_asociadas": "Establece adecuadas relaciones con redes complejas, logrando apoyo y cooperación de las personas necesarias."
+    },
+    {
+      "grado": 4,
+      "indicador": "Establece relaciones efectivas de influencia y cooperación.",
+      "conductas_asociadas": "Establece rápida y efectivamente relaciones con redes complejas, logrando la cooperación de las personas necesarias para manejar su influencia sobre entes, organismos, grupos de interés, proveedores y la comunidad toda."
+    }
+  ],
+  "CG-26": [
+    {
+      "grado": 1,
+      "indicador": "Tiene miedo escénico.",
+      "conductas_asociadas": "El nerviosismo frente a los medios o a auditorios no habituales no le permite manejar adecuadamente las exposiciones públicas."
+    },
+    {
+      "grado": 2,
+      "indicador": "Tiene buen manejo frente a circunstancias diversas.",
+      "conductas_asociadas": "Se comunica adecuadamente, en circunstancias diversas y difíciles."
+    },
+    {
+      "grado": 3,
+      "indicador": "Se comunica adecuadamente en pos de los objetivos y metas institucionales.",
+      "conductas_asociadas": "Se maneja adecuadamente en situaciones difíciles o cuando esta presionado. Comunica exactamente lo que espera en pos de los objetivos y metas institucionales."
+    },
+    {
+      "grado": 4,
+      "indicador": "Es importante para el poner en alto a la organización.",
+      "conductas_asociadas": "Se comunica con claridad y precisión en cualquier circunstancia, aun en situaciones difíciles, cuando debe informar cosas que no comparte o esta presionado. La imagen de la organización esta por encima de sus intereses personales."
+    }
+  ],
+  "CG-27": [
+    {
+      "grado": 1,
+      "indicador": "No acepta errores en sus acciones.",
+      "conductas_asociadas": "Presenta dificultades para explicar y explicarse las razones de los errores. No pide ayuda y le resulta difícil cambiar."
+    },
+    {
+      "grado": 2,
+      "indicador": "Refleja en otros los errores de las acciones.",
+      "conductas_asociadas": "Realiza explicaciones pormenorizadas de las causas de los propios errores, o culpa a otros o a las circunstancias por las equivocaciones."
+    },
+    {
+      "grado": 3,
+      "indicador": "Comprende los propios errores.",
+      "conductas_asociadas": "Aprende de los propios errores. Analiza sus acciones para comprender fracasos y mejorar en el futuro."
+    },
+    {
+      "grado": 4,
+      "indicador": "Busca las soluciones más favorables y no se derrota.",
+      "conductas_asociadas": "Sigue adelante, admite sus errores a otros, pide retroalimentación o busca activamente información sobre su accionar para agregar valor a sus análisis y corregir problemas."
+    }
+  ],
+  "CG-28": [
+    {
+      "grado": 0,
+      "indicador": "Utiliza la información que le suministra su supervisor para realizar su trabajo.",
+      "conductas_asociadas": "No busca información adicional sobre una situación, mas allá de la que le proporcionan."
+    },
+    {
+      "grado": 1,
+      "indicador": "Busca información concreta y especifica.",
+      "conductas_asociadas": "Formula preguntas directas a las personas que tienen su inmediata disposición o están involucradas en la situación. Consulta los recursos disponibles."
+    },
+    {
+      "grado": 2,
+      "indicador": "Indaga más allá de lo aparente.",
+      "conductas_asociadas": "Formula una serie de preguntas de sondeo para llegar a la raíz del problema o situación."
+    },
+    {
+      "grado": 3,
+      "indicador": "Recolecta información utilizando sus propias técnicas para obtener un cúmulo de datos.",
+      "conductas_asociadas": "Utiliza sus propios sistemas o hábitos personales, tales como recorridos por las áreas de trabajo, reuniones informales, etc. A fin de recopilar información diversa que le permita la solución de problemas."
+    },
+    {
+      "grado": 4,
+      "indicador": "Constantemente busca información actualizada y de expertos para enriquecer su trabajo y solucionar problemas.",
+      "conductas_asociadas": "Involucra a terceras personas y las utiliza para la búsqueda u obtención de información destinada a la solución de los problemas o situaciones existentes."
+    }
+  ],
+  "CG-29": [
+    {
+      "grado": 1,
+      "indicador": "Simplemente cumple con el objetivo fijado.",
+      "conductas_asociadas": "Cumple con los tomando todos los márgenes de tolerancia previstos y la calidad mínima necesaria para cumplir el objetivo fijado sin comprometer el resultado del conjunto."
+    },
+    {
+      "grado": 2,
+      "indicador": "Cumple con el objetivo fijado en función del conjunto.",
+      "conductas_asociadas": "Trabaja en función de los objetivos fijados en conjunto, participando y esperando lo mismo de los demás."
+    },
+    {
+      "grado": 3,
+      "indicador": "Cumple con el objetivo fijado sin necesidad de supervisión constante.",
+      "conductas_asociadas": "Cumple con los plazos preestablecidos y con la calidad requerida, preocupándose para lograr los objetivos sin necesidad de recordatorios o consignas especiales, atento a lo que los compañeros requieran sin descuidar sus propias tareas."
+    },
+    {
+      "grado": 4,
+      "indicador": "Dedicación y exclusividad en el cumplimiento para alcanzar el máximo resultado.",
+      "conductas_asociadas": "Desempeña las tareas con dedicación basándose en los objetivos acordados, cuidando cumplir tanto con los plazos como con la calidad requerida y aspirando alcanzar el máximo resultado posible, centrado en el apoyo recibido y prestado a sus compañeros. Su responsabilidad esta por encima de lo esperado en su nivel o posición."
+    }
+  ],
+  "CG-30": [
+    {
+      "grado": 0,
+      "indicador": "No demuestra interés por los valores patrióticos e institucionales.",
+      "conductas_asociadas": "No demuestra interés por conocer los objetivos y metas organizacionales. Evade comentarios sobre el tema cívico."
+    },
+    {
+      "grado": 1,
+      "indicador": "Muestra una adecuada conducta cívica.",
+      "conductas_asociadas": "Se preocupa por dar una buena imagen del organismo."
+    },
+    {
+      "grado": 2,
+      "indicador": "Se preocupa por la integridad de la institución.",
+      "conductas_asociadas": "Se esmera para que la institución de resultados esperados a los ciudadanos. Transmite valores patrióticos."
+    },
+    {
+      "grado": 3,
+      "indicador": "Esta en constante búsqueda de mecanismos que favorezcan la integridad de la institución.",
+      "conductas_asociadas": "Vela por el amor y respeto de los símbolos patrios, así como de los valores institucionales."
+    },
+    {
+      "grado": 4,
+      "indicador": "Su acción principal va dirigida al logro de los objetivos institucionales y patrios.",
+      "conductas_asociadas": "Se esmera por enaltecer los valores patrióticos e institucionales. Siempre sus respuestas vas dirigidas al resguardo e integridad de la institución"
+    }
+  ]
+}

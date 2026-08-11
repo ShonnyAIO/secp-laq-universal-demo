@@ -1,0 +1,19 @@
+AUTOPRUEBA OK - SECP-LAQ Universal v0.3
+[OK] CFT=30 - 30
+[OK] Guías CFT=30 - 30
+[OK] Grados oficiales completos
+[OK] Usa st.select_slider - 2
+[OK] CPE inicia Sin valorar
+[OK] Evaluación sin data_editor
+[OK] CFT únicas
+[OK] CPE no vacías - 24
+[OK] CPE únicas
+[OK] Matriz completa - 720 vs 720
+[OK] Cruces únicos
+[OK] Intensidad 1-4
+[OK] Justificación completa
+[OK] Formación 3/CPE - 72 vs 72
+[OK] Ruta 7 niveles - 7
+[OK] Fuentes con URL
+[OK] app.py compila
+[OK] SQLite persiste - ('Demo', 72.0)
